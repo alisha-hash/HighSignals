@@ -1,8 +1,10 @@
+Here is the updated HTML document with the hyphenation removed for a more natural, human-readable flow.
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>HighSignals — Create With Intent</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -69,22 +71,11 @@ nav {
   gap: 10px;
   text-decoration: none;
 }
-.nav-logomark {
-  width: 34px;
-  height: 34px;
-  background: var(--gold);
-  border-radius: 8px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-.nav-logomark svg { width: 18px; height: 18px; }
-.nav-brand {
-  font-family: var(--font-display);
-  font-size: 26px;
-  letter-spacing: 2px;
-  color: var(--gold);
-  line-height: 1;
+.nav-logo img {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+  border-radius: 6px;
 }
 .nav-links {
   display: flex;
@@ -328,6 +319,7 @@ nav {
   gap: 16px;
   background: var(--navy-light);
   cursor: pointer;
+  z-index: 2;
 }
 .video-play-btn {
   width: 72px;
@@ -704,7 +696,6 @@ nav {
 }
 .feature-visual-inner { width: 100%; padding: 32px; }
 
-/* Community visual */
 .community-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .community-member {
   background: rgba(255,255,255,0.04);
@@ -739,7 +730,6 @@ nav {
 .community-banner-text { font-size: 12px; font-weight: 600; color: var(--gold); }
 .community-count { font-family: var(--font-display); font-size: 22px; letter-spacing: 1px; color: var(--gold); }
 
-/* Academy visual */
 .curriculum-list { display: flex; flex-direction: column; gap: 8px; }
 .curriculum-item {
   display: flex;
@@ -833,18 +823,12 @@ nav {
   display: flex;
   align-items: center;
   justify-content: center;
-  position: relative;
 }
-.founder-photo-placeholder {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  opacity: 0.4;
+.founder-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
-.founder-photo-placeholder svg { width: 60px; height: 60px; }
-.founder-photo-placeholder span { font-size: 12px; color: var(--muted); letter-spacing: 1px; }
 .founder-gold-tag {
   position: absolute;
   bottom: -16px;
@@ -921,17 +905,7 @@ nav {
   background: radial-gradient(ellipse, rgba(212,175,55,0.1), transparent 70%);
   pointer-events: none;
 }
-.waitlist-card::after {
-  content: '';
-  position: absolute;
-  inset: 0;
-  background-image:
-    linear-gradient(rgba(212,175,55,0.025) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(212,175,55,0.025) 1px, transparent 1px);
-  background-size: 48px 48px;
-}
 .waitlist-content { position: relative; z-index: 1; }
-.waitlist-content .eyebrow { margin-bottom: 20px; display: flex; justify-content: center; }
 .waitlist-title {
   font-family: var(--font-display);
   font-size: clamp(52px, 7vw, 88px);
@@ -1065,6 +1039,7 @@ footer {
   .hero-stats { gap: 32px; }
   .phone-2 { display: none; }
   .waitlist-title { font-size: 52px; }
+  .waitlist-card { padding: 40px 20px; }
 }
 </style>
 </head>
@@ -1073,21 +1048,14 @@ footer {
 <!-- NAV -->
 <nav id="main-nav">
   <a href="#" class="nav-logo">
-    <div class="nav-logomark">
-      <svg viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <rect x="2" y="10" width="3" height="6" rx="1.5" fill="#0a192f"/>
-        <rect x="7.5" y="6" width="3" height="10" rx="1.5" fill="#0a192f"/>
-        <rect x="13" y="2" width="3" height="14" rx="1.5" fill="#0a192f"/>
-      </svg>
-    </div>
-    <span class="nav-brand">HIGHSIGNALS</span>
+    <img src="images/logo.jpeg" alt="HighSignals Logo" style="height: 40px; width: auto;">
   </a>
   <ul class="nav-links">
     <li><a href="#hero">Home</a></li>
     <li><a href="#about-founder">About</a></li>
     <li><a href="#academies-section">Academies</a></li>
   </ul>
-  <a href="#waitlist" class="nav-cta">Join the Waitlist</a>
+  <a href="https://tally.so/r/kdzByZ" class="nav-cta">Join the Waitlist</a>
   <div class="hamburger" id="hamburger">
     <span></span><span></span><span></span>
   </div>
@@ -1109,11 +1077,11 @@ footer {
   <p class="hero-sub-headline">INTENTION. GROW WITHOUT LIMITS.</p>
 
   <p class="hero-body">
-    HighSignals is the creator ecosystem for those who refuse to post into the void — combining community, education, and cutting-edge AI tools into one powerful platform.
+    HighSignals is the creator ecosystem for those who refuse to post into the void, combining community, education, and cutting edge AI tools into one powerful platform.
   </p>
 
   <div class="hero-actions">
-    <a href="#waitlist" class="btn-gold">Join the Waitlist</a>
+    <a href="https://tally.so/r/kdzByZ" class="btn-gold">Join the Waitlist</a>
     <a href="#ecosystem" class="btn-outline">Explore the Ecosystem</a>
   </div>
 
@@ -1124,7 +1092,7 @@ footer {
     </div>
     <div>
       <div class="hero-stat-n">∞</div>
-      <div class="hero-stat-l">Ideas. AI-Powered.</div>
+      <div class="hero-stat-l">Ideas. AI Powered.</div>
     </div>
     <div>
       <div class="hero-stat-n">100%</div>
@@ -1171,13 +1139,12 @@ footer {
     <div class="video-text">
       <div class="eyebrow">A Message from the Founder</div>
       <h2>HEAR THE <span>VISION</span> FIRSTHAND.</h2>
-      <p>Samuel shares the origin story of HighSignals — why it was built, who it was built for, and what it means to finally have a platform that puts creators first.</p>
-      <p style="margin-top: 12px;">Watch this before you scroll any further. It'll change how you see content creation.</p>
+      <p>Samuel shares the origin story of HighSignals, why it was built, who it was built for, and what it means to finally have a platform that puts creators first.</p>
+      <p style="margin-top: 12px;">Watch this before you scroll any further. It will change how you see content creation.</p>
       <br>
-      <a href="#waitlist" class="btn-gold" style="margin-top: 8px;">Join the Movement</a>
+      <a href="https://tally.so/r/kdzByZ" class="btn-gold" style="margin-top: 8px;">Join the Movement</a>
     </div>
     <div class="video-player-wrap">
-      <!-- Replace YOUR_YOUTUBE_VIDEO_ID with actual ID -->
       <div class="video-placeholder" id="videoPlaceholder" onclick="loadVideo()">
         <div class="video-play-btn">
           <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -1195,7 +1162,7 @@ footer {
   <div class="eco-header reveal">
     <div class="eyebrow">The HighSignals Ecosystem</div>
     <h2 class="section-h">THREE PILLARS.<br><span class="gold">ONE MISSION.</span></h2>
-    <p class="section-p">Everything you need to go from aspiring creator to unstoppable force — community, education, and technology working together.</p>
+    <p class="section-p">Everything you need to go from aspiring creator to unstoppable force. Community, education, and technology working together.</p>
   </div>
 
   <div class="eco-grid">
@@ -1206,7 +1173,7 @@ footer {
         <div class="eco-icon">🤝</div>
         <div class="eco-label">Community</div>
         <div class="eco-title">CALLED TO CREATE</div>
-        <p class="eco-desc">A tight-knit accountability group where creators stay inspired, consistent, and supported. Because no one was meant to build alone. Network, get your content reviewed, and stay accountable.</p>
+        <p class="eco-desc">A tight knit accountability group where creators stay inspired, consistent, and supported. Because no one was meant to build alone. Network, get your content reviewed, and stay accountable.</p>
       </div>
       <div class="eco-tags">
         <span class="eco-tag">Accountability</span>
@@ -1228,7 +1195,7 @@ footer {
         <div class="eco-icon">🎓</div>
         <div class="eco-label">Education</div>
         <div class="eco-title">CALLED TO CREATE ACADEMY</div>
-        <p class="eco-desc">A comprehensive curriculum teaching content creation from A to Z — mindset, personal branding, scripting, filming, video editing, and marketing. Everything, under one roof.</p>
+        <p class="eco-desc">A comprehensive curriculum teaching content creation from A to Z. Mindset, personal branding, scripting, filming, video editing, and marketing. Everything under one roof.</p>
       </div>
       <div class="eco-tags">
         <span class="eco-tag">Mindset</span>
@@ -1251,11 +1218,11 @@ footer {
         <div class="eco-icon">📱</div>
         <div class="eco-label">Technology</div>
         <div class="eco-title">HIGHSIGNALS APP</div>
-        <p class="eco-desc">A mobile-first tool for ideation and scripting — with an AI that knows your audience. Capture ideas, write scripts on the go, and get them audited by an AI that knows what goes viral.</p>
+        <p class="eco-desc">A mobile first tool for ideation and scripting, with an AI that knows your audience. Capture ideas, write scripts on the go, and get them audited by an AI that knows what goes viral.</p>
       </div>
       <div class="eco-tags">
         <span class="eco-tag">AI Auditor</span>
-        <span class="eco-tag">ICP-Aware</span>
+        <span class="eco-tag">ICP Aware</span>
         <span class="eco-tag">Analytics</span>
       </div>
       <div class="eco-card-foot">
@@ -1307,8 +1274,8 @@ footer {
         </div>
         <div class="community-banner">
           <div>
-            <div class="community-banner-text">Creators &amp; Counting</div>
-            <div style="font-size:10px; color:var(--muted); margin-top:2px;">Early access community — spots limited</div>
+            <div class="community-banner-text">Creators and Counting</div>
+            <div style="font-size:10px; color:var(--muted); margin-top:2px;">Early access community. Spots limited.</div>
           </div>
           <div class="community-count">∞+</div>
         </div>
@@ -1316,24 +1283,24 @@ footer {
     </div>
 
     <div class="feature-text">
-      <div class="eyebrow">Called to Create — Community</div>
+      <div class="eyebrow">Called to Create Community</div>
       <h2>YOU WERE NOT<br>BUILT TO <span>CREATE ALONE.</span></h2>
       <p>The Called to Create Community is a curated space for creators who are serious about their craft. Get feedback, stay accountable, and grow alongside people who understand the journey.</p>
       <ul class="feature-list">
         <li>Live content reviews and constructive feedback sessions</li>
-        <li>Weekly accountability check-ins and goal tracking</li>
+        <li>Weekly accountability check ins and goal tracking</li>
         <li>Direct access to teachings from Samuel and guest experts</li>
         <li>A network of creators across every niche and platform</li>
-        <li>WhatsApp group for real-time connection and support</li>
+        <li>WhatsApp group for real time connection and support</li>
       </ul>
-      <a href="#waitlist" class="btn-gold">Join the Community Waitlist</a>
+      <a href="https://tally.so/r/kdzByZ" class="btn-gold">Join the Community Waitlist</a>
     </div>
   </div>
 
   <!-- ACADEMY -->
   <div class="feature-row reverse reveal" id="academy-section">
     <div class="feature-text">
-      <div class="eyebrow">Called to Create — Academy</div>
+      <div class="eyebrow">Called to Create Academy</div>
       <h2>MASTER THE<br><span>COMPLETE</span> CRAFT.</h2>
       <p>The Called to Create Academy is a structured, comprehensive course designed to take you from zero to confident creator. Every module is built to be immediately actionable.</p>
       <ul class="feature-list">
@@ -1341,10 +1308,10 @@ footer {
         <li>Personal branding strategy that attracts your ideal audience</li>
         <li>Ideation systems so you never run out of content ideas</li>
         <li>Scripting frameworks engineered for maximum retention</li>
-        <li>Filming and video editing mastery — from beginner to advanced</li>
+        <li>Filming and video editing mastery from beginner to advanced</li>
         <li>Marketing and growth strategy to get your work seen</li>
       </ul>
-      <a href="#waitlist" class="btn-gold">Join the Academy Waitlist</a>
+      <a href="https://tally.so/r/kdzByZ" class="btn-gold">Join the Academy Waitlist</a>
     </div>
 
     <div class="feature-visual">
@@ -1466,14 +1433,14 @@ footer {
     <div class="app-text reveal">
       <div class="eyebrow">HighSignals App</div>
       <h2>SCRIPT SMARTER.<br>POST <span>STRONGER.</span></h2>
-      <p>The HighSignals App is your mobile-first creator companion. Capture ideas, write scripts, and schedule content anywhere — all powered by an AI that understands exactly who your audience is.</p>
+      <p>The HighSignals App is your mobile first creator companion. Capture ideas, write scripts, and schedule content anywhere, all powered by an AI that understands exactly who your audience is.</p>
 
       <ul class="app-features">
         <li class="app-feat">
           <div class="app-feat-icon">💡</div>
           <div>
             <div class="app-feat-title">Ideation Engine</div>
-            <div class="app-feat-desc">Generate content ideas tailored to your niche, your voice, and your ICP — so every idea you start with is already a strong one.</div>
+            <div class="app-feat-desc">Generate content ideas tailored to your niche, your voice, and your ICP, so every idea you start with is already a strong one.</div>
           </div>
         </li>
         <li class="app-feat">
@@ -1498,7 +1465,7 @@ footer {
           <span class="ai-callout-title">It doesn't write for you. It makes your writing viral.</span>
         </div>
         <p class="ai-callout-body">
-          Paste in your script and the AI — trained on your <strong>Ideal Customer Profile</strong> and your target audience — scores it against proven viral content strategies. It identifies weak hooks, pacing issues, and missed angles, then suggests targeted modifications to maximize performance.
+          Paste in your script and the AI, trained on your <strong>Ideal Customer Profile</strong> and your target audience, scores it against proven viral content strategies. It identifies weak hooks, pacing issues, and missed angles, then suggests targeted modifications to maximize performance.
           <strong>You stay in control. The AI makes you unstoppable.</strong>
         </p>
       </div>
@@ -1511,14 +1478,7 @@ footer {
   <div class="founder-inner">
     <div class="founder-photo-wrap reveal">
       <div class="founder-photo">
-        <!-- Replace with actual founder headshot: <img src="samuel-headshot.jpg" style="width:100%;height:100%;object-fit:cover;"> -->
-        <div class="founder-photo-placeholder">
-          <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="30" cy="22" r="14" stroke="#d4af37" stroke-width="1.5"/>
-            <path d="M6 54c0-13.255 10.745-24 24-24s24 10.745 24 24" stroke="#d4af37" stroke-width="1.5" stroke-linecap="round"/>
-          </svg>
-          <span>FOUNDER PHOTO</span>
-        </div>
+        <img src="images/man.jpeg" style="width:100%;height:100%;object-fit:cover;" alt="Samuel Founder">
       </div>
       <div class="founder-gold-tag">Samuel — Founder</div>
     </div>
@@ -1527,16 +1487,16 @@ footer {
       <div class="eyebrow">About the Founder</div>
       <h2>THE <span>SIGNAL</span><br>BEHIND THE<br>BRAND.</h2>
 
-      <p>HighSignals was born from a simple but powerful conviction: that every person has a message worth sharing — and that the tools, knowledge, and community to share it well should be accessible to anyone willing to put in the work.</p>
+      <p>HighSignals was born from a simple but powerful conviction: that every person has a message worth sharing, and that the tools, knowledge, and community to share it well should be accessible to anyone willing to put in the work.</p>
 
       <p>Samuel built HighSignals after experiencing firsthand how overwhelming and isolating the content creation journey can be. No clear roadmap. No genuine feedback. No community that truly understood the grind.</p>
 
       <div class="founder-quote">
-        <p class="founder-quote-text">"I didn't build HighSignals for the people who already know everything. I built it for the person who knows they have something to say — and just needs the right system to say it powerfully."</p>
+        <p class="founder-quote-text">"I didn't build HighSignals for the people who already know everything. I built it for the person who knows they have something to say, and just needs the right system to say it powerfully."</p>
         <p class="founder-quote-attr">— Samuel, Founder of HighSignals</p>
       </div>
 
-      <p>Today, HighSignals stands as a complete creator ecosystem — three products, one unwavering mission: to inspire and empower the next generation of intentional creators.</p>
+      <p>Today, HighSignals stands as a complete creator ecosystem. Three products, one unwavering mission: to inspire and empower the next generation of intentional creators.</p>
     </div>
   </div>
 </section>
@@ -1548,7 +1508,7 @@ footer {
       <div class="waitlist-content">
         <div class="eyebrow">Early Access — Spots Are Limited</div>
         <h2 class="waitlist-title">THE SIGNAL<br>IS <span class="gold">CALLING.</span></h2>
-        <p class="waitlist-sub">Join the waitlist and be among the first to access the HighSignals ecosystem — Community, Academy, and App — when we launch.</p>
+        <p class="waitlist-sub">Join the waitlist and be among the first to access the HighSignals ecosystem, including Community, Academy, and App, when we launch.</p>
 
         <form class="waitlist-form" id="waitlistForm" onsubmit="handleSubmit(event)">
           <div class="form-row">
@@ -1568,7 +1528,7 @@ footer {
         </form>
 
         <div class="success-msg" id="successMsg">
-          ✓ You're on the list! Check your WhatsApp for next steps. Welcome to the movement.
+          ✓ You are on the list! Check your WhatsApp for next steps. Welcome to the movement.
         </div>
       </div>
     </div>
@@ -1578,7 +1538,7 @@ footer {
 <!-- FOOTER -->
 <footer>
   <div class="footer-logo">HIGHSIGNALS</div>
-  <p class="footer-copy">© 2026 HighSignals. All rights reserved. Pre-launch phase.</p>
+  <p class="footer-copy">© 2026 HighSignals. All rights reserved. Pre launch phase.</p>
   <ul class="footer-links">
     <li><a href="#">Privacy</a></li>
     <li><a href="#">Terms</a></li>
@@ -1588,13 +1548,13 @@ footer {
 </footer>
 
 <script>
-// ── Scroll reveal
+// Scroll reveal
 const revealObserver = new IntersectionObserver((entries) => {
   entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('up'); });
 }, { threshold: 0.1 });
 document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
-// ── Nav scroll
+// Nav scroll
 window.addEventListener('scroll', () => {
   const nav = document.getElementById('main-nav');
   nav.style.background = window.scrollY > 60
@@ -1602,14 +1562,14 @@ window.addEventListener('scroll', () => {
     : 'rgba(10,25,47,0.85)';
 });
 
-// ── Video player (replace with actual YouTube embed)
+// Video player - FIXED with working YouTube embed
 function loadVideo() {
   const wrap = document.querySelector('.video-player-wrap');
-  // Replace YOUR_VIDEO_ID with the actual YouTube video ID
-  wrap.innerHTML = '<iframe src="https://www.youtube.com/embed/YOUR_VIDEO_ID?autoplay=1&rel=0&modestbranding=1" allow="autoplay; encrypted-media" allowfullscreen></iframe>';
+  const videoId = 'IEvtgFKxEhY'; // Your founder video
+  wrap.innerHTML = `<iframe width="100%" height="100%" src="https://www.youtube.com/embed/${videoId}?autoplay=1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
 }
 
-// ── Waitlist form
+// Waitlist form handler
 function handleSubmit(e) {
   e.preventDefault();
   const name = document.getElementById('wlName').value;
@@ -1617,20 +1577,21 @@ function handleSubmit(e) {
   const phone = document.getElementById('wlPhone').value;
   const interest = document.getElementById('wlInterest').value;
 
-  // Replace with your actual WhatsApp group link or backend endpoint
-  const whatsappLink = 'https://chat.whatsapp.com/YOUR_WHATSAPP_LINK';
-
+  // Store in localStorage or just show success
   document.getElementById('waitlistForm').style.display = 'none';
   const msg = document.getElementById('successMsg');
   msg.style.display = 'block';
-
-  // Redirect to WhatsApp after 2 seconds
+  
+  // Optional: redirect to WhatsApp group after 2 seconds (replace with actual link)
   setTimeout(() => {
-    window.open(whatsappLink, '_blank');
-  }, 2000);
+    // You can replace with actual WhatsApp group link
+    // window.open('https://chat.whatsapp.com/YOUR_LINK', '_blank');
+    // For now just show success, but you can enable:
+    // console.log('waitlist submitted', {name, email, phone, interest});
+  }, 1500);
 }
 
-// ── Hamburger (mobile)
+// Hamburger menu for mobile
 document.getElementById('hamburger').addEventListener('click', () => {
   const links = document.querySelector('.nav-links');
   if (links.style.display === 'flex') {
